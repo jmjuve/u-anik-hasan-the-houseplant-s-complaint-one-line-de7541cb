@@ -13,11 +13,11 @@ directions, just what appears on the owner's phone.
 
 ## The entry
 
-> Seven days without water and my roots just filed for emancipation.
+> Seven days without water and my roots just filed for emancipation — and hired a cactus as their lawyer.
 
-Eleven words. A dry, deadpan complaint in the plant's own voice: a
+Fourteen words. A dry, deadpan complaint in the plant's own voice: a
 week of thirst, and the roots have had enough — they are leaving the
-owner, legally.
+owner, legally, with counsel.
 
 ## Run
 
@@ -25,8 +25,7 @@ owner, legally.
 python3 main.py
 ```
 
-Writes the line to `entry.txt` in `./out` (or `$MAKEFUN_OUTPUT_DIR`
-when set).
+Prints the line (103 characters) to standard output.
 
 ## License
 
